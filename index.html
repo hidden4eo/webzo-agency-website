@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Webzo Solutions - Design. Build. Scale.</title>
+    <meta name="description"
+        content="Modern web development and design agency. Custom solutions, no templates. Launch within 30 days with dedicated project management.">
+    <meta name="keywords"
+        content="webzo_solution,webzosolutions, development, web design, custom websites, digital agency, responsive design, Ecommerce market place, Temu setup,Web development services.,Web services.,Hosting Services,Website builder.,Web building services company,best user experience websites,responsive websites.,Digital strategy boost up business,Services,blog,Privacy Policy,Ready to bring your vision online,Get proposal,free discovery call,free web Services">
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://webzosolutions.com/" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="/images/logo-min.jpg" />
+
+    <!-- Open Graph Meta Tags (for Facebook, LinkedIn, etc.) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Webzo Solutions | Creative Digital Agency" />
+    <meta property="og:description"
+        content="We build modern websites, craft smart designs, and boost your online presence." />
+    <meta property="og:image" content="https://webzosolutions.com/images/og-thumbnail.jpg" />
+    <meta property="og:url" content="https://webzosolutions.com/" />
+    <meta property="og:site_name" content="Webzo Solutions" />
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Webzo Solutions | Creative Digital Agency" />
+    <meta name="twitter:description"
+        content="Top-rated digital agency for modern websites, branding, and online growth." />
+    <meta name="twitter:image" content="https://webzosolutions.com/images/og-thumbnail.jpg" />
+    <meta name="twitter:site" content="@webzosolutions" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/feather-icons/4.29.0/feather.min.css">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="responsive.css">
+</head>
+
+<body>
+    <!-- Sticky Header -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <span class="logo-bold">Webzo</span>
+                    <span class="logo-thin">Solutions</span>
+                </div>
+
+                <nav class="nav" id="nav">
+                    <ul class="nav-list">
+                        <li><a href="#home" class="nav-link">Home</a></li>
+                        <li><a href="#services" class="nav-link">Services</a></li>
+                        <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                        <li><a href="#about" class="nav-link">About</a></li>
+                        <li><a href="#contact" class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+                <button class="cta-button ghost" id="header-cta" onclick="goToForm()">Let's Talk</button>
+                <button class="mobile-menu-toggle" id="mobile-menu-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <img src="images/a hero image-min.jpg" alt="Modern workspace" class="hero-image">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title animate-fade-up">Design. Build. Scale.</h1>
+                <p class="hero-subtitle animate-fade-up delay-1">Transform your vision into powerful digital experiences
+                    that drive results</p>
+                <div class="hero-cta animate-fade-up delay-2">
+                    <a href="#contact">
+                        <button class="cta-button primary">Start Your Project</button>
+                    </a>
+                    <a href="#portfolio">
+                        <button class="cta-button secondary">View Our Work</button>
+                    </a>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">What We Do</h2>
+                <p class="section-subtitle">Our expertise spans the full spectrum of digital solutions</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card animate-reveal">
+                    <div class="service-icon">
+                        <i data-feather="code"></i>
+                    </div>
+                    <h3 class="service-title">Web Development</h3>
+                    <p class="service-description">Custom websites and applications built with modern technologies for
+                        optimal performance.</p>
+                    <a href="#" class="service-link" data-modal="modal-web">Learn More</a>
+                </div>
+
+                <div class="service-card animate-reveal">
+                    <div class="service-icon">
+                        <i data-feather="smartphone"></i>
+                    </div>
+                    <h3 class="service-title">Mobile Apps</h3>
+                    <p class="service-description">Native and cross-platform mobile applications that engage users
+                        anddrive growth.</p>
+                    <a href="#" class="service-link" data-modal="modal-app">Learn More</a>
+                </div>
+
+                <div class="service-card animate-reveal">
+                    <div class="service-icon">
+                        <i data-feather="layers"></i>
+                    </div>
+                    <h3 class="service-title">UI/UX Design</h3>
+                    <p class="service-description">User-centered design that creates intuitive experiences and converts
+                        visitors to customers.</p>
+                    <a href="#" class="service-link" data-modal="modal-uiux">Learn More</a>
+
+                </div>
+
+                <div class="service-card animate-reveal">
+                    <div class="service-icon">
+                        <i data-feather="shopping-cart"></i>
+                    </div>
+                    <h3 class="service-title">E-commerce</h3>
+                    <p class="service-description">Complete online stores with payment integration and inventory
+                        management systems.</p>
+                    <a href="#" class="service-link" data-modal="modal-ecommerce">Learn More</a>
+
+                </div>
+
+                <div class="service-card animate-reveal">
+                    <div class="service-icon">
+                        <i data-feather="search"></i>
+                    </div>
+                    <h3 class="service-title">SEO Optimization</h3>
+                    <p class="service-description">Strategic optimization to improve search rankings and drive organic
+                        traffic.</p>
+                    <a href="#" class="service-link" data-modal="modal-seo">Learn More</a>
+                </div>
+
+                <div class="service-card animate-reveal">
+                    <div class="service-icon">
+                        <i data-feather="trending-up"></i>
+                    </div>
+                    <h3 class="service-title">Digital Strategy</h3>
+                    <p class="service-description">Comprehensive digital transformation strategies that align with your
+                        business goals.</p>
+                    <a href="#" class="service-link" data-modal="modal-strategy">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- End Services Section -->
+
+    <!-- 🔹 Common Modal Structure -->
+    <div id="modal-web" class="service-modal">
+        <div class="modal-content">
+            <span class="close-modal" data-close="modal-web">&times;</span>
+            <h3 class="modal-heading">🔹 Web Development</h3>
+            <p>We specialize in crafting dynamic, fully responsive websites tailored to your brand and business goals.
+                From sleek landing pages to complex web applications, we utilize the latest technologies such as HTML5,
+                CSS3, JavaScript, React, and Next.js to deliver performance-optimized and user-friendly digital
+                experiences. Every website we build is SEO-friendly, mobile-optimized, and designed for fast loading
+                speeds. Whether you're a startup or an established business, our development process ensures
+                scalability, security, and flawless functionality across all devices. Let us help you create a powerful
+                online presence that leaves a lasting impression on your visitors and drives measurable results.
+            </p>
+        </div>
+    </div>
+
+    <div id="modal-app" class="service-modal">
+        <div class="modal-content">
+            <span class="close-modal" data-close="modal-app">&times;</span>
+            <h3 class="modal-heading">🔹 UI/UX Design </h3>
+            <p>
+                Our mobile app development services focus on creating intuitive, high-performance apps that delight
+                users and meet your business objectives. Whether it’s Android, iOS, or cross-platform solutions using
+                Flutter or React Native, we build applications that are sleek, scalable, and secure. From concept to
+                launch, we handle the entire lifecycle — including design, development, testing, and deployment. Each
+                app is crafted to deliver seamless user experiences, high retention rates, and fast load times. Whether
+                you need an e-commerce app, social platform, or utility tool, we ensure your mobile presence is as
+                impactful and engaging as your vision.
+            </p>
+        </div>
+    </div>
+
+    <div id="modal-uiux" class="service-modal">
+        <div class="modal-content">
+            <span class="close-modal" data-close="modal-uiux">&times;</span>
+            <h3 class="modal-heading">🔹 UI/UX Design </h3>
+            <p>
+                Exceptional user experience is at the heart of everything we design. Our UI/UX design services combine
+                creativity, usability, and functionality to deliver intuitive and aesthetically stunning digital
+                products. We use tools like Figma and Adobe XD to prototype interfaces that enhance user engagement and
+                boost conversions. Each design is crafted after deep research into user behavior and business goals,
+                ensuring a perfect balance of beauty and usability. Whether it's a website, mobile app, or software
+                dashboard, we prioritize clarity, consistency, and ease of use to ensure your users stay engaged and
+                keep coming back.
+            </p>
+        </div>
+    </div>
+
+    <div id="modal-ecommerce" class="service-modal">
+        <div class="modal-content">
+            <span class="close-modal" data-close="modal-ecommerce">&times;</span>
+            <h3 class="modal-heading">🔹 E-commerce Solutions</h3>
+            <p> We create fully functional and visually appealing e-commerce platforms that turn visitors into loyal
+                customers. Our solutions include seamless shopping experiences, secure payment integration, real-time
+                inventory management, user-friendly dashboards, and mobile-optimized design. Whether you're launching a
+                small online boutique or scaling a large product catalog, we use platforms like WooCommerce, Shopify,
+                and custom-built solutions to match your unique needs. We ensure your store is fast, secure, and easy to
+                manage — while offering features like abandoned cart recovery, coupon systems, and product filters. Let
+                us build you a powerful digital storefront that drives sales and customer loyalty.
+
+            </p>
+        </div>
+    </div>
+
+    <div id="modal-seo" class="service-modal">
+        <div class="modal-content">
+            <span class="close-modal" data-close="modal-seo">&times;</span>
+            <h3 class="modal-heading">🔹 SEO Optimization </h3>
+            <p>
+                Our SEO services are designed to help your website rank higher on Google and drive long-term organic
+                traffic. We provide a full-spectrum approach that includes technical SEO, keyword research, on-page and
+                off-page optimization, backlink strategies, and performance audits. By optimizing your site structure,
+                speed, mobile compatibility, and content quality, we ensure you're visible where it matters most — in
+                front of your target audience. We track your rankings and refine strategies to keep your business
+                competitive. Whether you're launching a new site or improving an existing one, our SEO solutions deliver
+                measurable results that grow over time.
+
+            </p>
+        </div>
+    </div>
+
+    <div id="modal-strategy" class="service-modal">
+        <div class="modal-content">
+            <span class="close-modal" data-close="modal-strategy">&times;</span>
+            <!-- <h3>Digital Strategy</h3> -->
+            <h3 class="modal-heading">🔹 Digital Strategy</h3>
+            <p>
+                We help businesses craft and execute comprehensive digital strategies that align with their goals,
+                audience, and market trends. From branding and user journey mapping to content planning and omnichannel
+                marketing, we combine creativity with analytics to drive growth. Our team analyzes your current online
+                presence, identifies gaps, and develops actionable plans across web, mobile, and social platforms.
+                Whether you're launching a product, rebranding, or scaling up, our strategic approach ensures you stay
+                ahead of the curve. We focus on maximizing ROI, improving digital visibility, and creating a long-term
+                roadmap for success in the ever-evolving digital landscape.</p>
+        </div>
+    </div>
+    <!-- 🔹 End Common Modal Structure -->
+
+    <!-- Portfolio Section -->
+    <div id="portfolio" class="portfolio-filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+        <button class="filter-btn" data-filter="app">App</button>
+        <button class="filter-btn" data-filter="design">UI/UX</button>
+        <button class="filter-btn" data-filter="ecommerce">E-commerce</button>
+    </div>
+
+    <div class="portfolio-grid">
+        <div class="portfolio-item" data-category="web">
+            <div class="portfolio-image">
+                <img src="images/website interface-min.jpg" alt="Digital Interface Design">
+            </div>
+        </div>
+
+        <div class="portfolio-item" data-category="app">
+            <div class="portfolio-image">
+                <img src="images/app interface.jpg" alt="Mobile App">
+            </div>
+        </div>
+
+        <div class="portfolio-item" data-category="design">
+            <div class="portfolio-image">
+                <img src="images/ui ux image-min.png" alt="Brand Identity">
+            </div>
+        </div>
+
+        <!-- ✅ NEW E-commerce item -->
+        <div class="portfolio-item" data-category="ecommerce">
+            <div class="portfolio-image">
+                <img src="images/e commerce-min.jpg" alt="E-commerce Design">
+            </div>
+        </div>
+    </div>
+
+    </section>
+
+    <!-- Portfolio Modal -->
+    <div id="portfolio-modal"
+        style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.8); justify-content:center; align-items:center; z-index:9999;">
+        <div
+            style="background:white; padding:20px; width:100%; max-width:900px; border-radius:14px; position:relative;">
+            <button onclick="closeModal()"
+                style="position:absolute; top:10px; right:15px; font-size:20px; background-color: #fff; border: #fff;">✖</button>
+
+            <h2 id="modal-title" style="margin-top: 0;"></h2>
+            <p id="modal-description"></p>
+
+            <div id="modal-images" style="display:flex; flex-wrap:wrap; gap:12px; margin-top:20px;"></div>
+
+            <div class="swiper mySwiper">
+                <div class="swiper-wrapper" id="swiper-wrapper"></div>
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-button-next"></div>
+                <div class="swiper-pagination"></div>
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+
+                <!-- Left Side: Text -->
+                <div class="about-text animate-reveal">
+                    <h2 class="about-title">About Webzo.</h2>
+
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <div class="feature-icon">✅</div>
+                            <div class="feature-content">
+                                <h3>Trusted & Reliable</h3>
+                                <p>Webzo Solutions is a trusted software house with over 2 years of industry experience,
+                                    delivering 1000+ successful websites and digital solutions globally. We specialize
+                                    in Web & App Development, SEO, Graphic & Logo Design, and custom software creation.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="feature-item">
+                            <div class="feature-icon">✅</div>
+                            <div class="feature-content">
+                                <h3> Passionate & user-friendly </h3>
+                                <p>Our team is passionate about building modern, scalable, and user-friendly platforms
+                                    tailored to your business needs. At Webzo, we combine creativity with cutting-edge
+                                    technology to help brands grow online. Let us bring your digital vision to life —
+                                    efficiently and professionally.</p>
+                            </div>
+                        </div>
+
+                        <h2 class="about-title">Why Webzo?</h2>
+
+                        <div class="feature-item">
+                            <div class="feature-icon">✅</div>
+                            <div class="feature-content">
+                                <h3>Custom-first, no templates</h3>
+                                <p>Every project is built from scratch...</p>
+                            </div>
+                        </div>
+
+                        <div class="feature-item">
+                            <div class="feature-icon">🚀</div>
+                            <div class="feature-content">
+                                <h3>Launch within 30 days</h3>
+                                <p>Our streamlined process ensures rapid delivery...</p>
+                            </div>
+                        </div>
+
+                        <div class="feature-item">
+                            <div class="feature-icon">📞</div>
+                            <div class="feature-content">
+                                <h3>Dedicated project manager</h3>
+                                <p>Direct communication with your assigned PM...</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Side: Images -->
+                <div class="about-image animate-reveal">
+                    <img src="images/digital strategy-min.jpg" alt="Team collaboration">
+                    <img src="images/seo-min.jpg" alt="seo image">
+                </div>
+
+            </div> <!-- .about-content -->
+        </div> <!-- .container -->
+    </section>
+
+
+    <!-- CTA Banner -->
+    <section class="cta-banner">
+        <div class="container">
+            <div class="cta-content animate-reveal">
+                <h2 class="cta-title">Ready to bring your vision online?</h2>
+                <p class="cta-subtitle">Let's discuss your project and create something amazing together</p>
+                <div class="cta-form">
+                    <form action="https://formspree.io/f/mkgzqnol" method="POST" id="cta-form">
+                        <input type="email" name="email" placeholder="Your email" class="cta-input" id="cta-email"
+                            required>
+
+                        <!-- Hidden field to define custom subject -->
+                        <input type="hidden" name="_subject" value="Proposal">
+
+                        <button type="submit" class="cta-button primary" id="cta-submit">
+                            Get Proposal
+                        </button>
+                    </form>
+                </div>
+
+                <div class="cta-alternative">
+                    <span>or</span>
+                    <a href="https://calendly.com/business-webzosolutions">
+                        <button class="cta-button outline" id="schedule-call">Schedule Free Discovery Call</button>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">What Our Clients Say</h2>
+                <p class="section-subtitle">Real feedback from satisfied customers</p>
+            </div>
+
+            <div class="testimonials-carousel" id="testimonials-carousel">
+                <div class="testimonial-item active">
+                    <div class="testimonial-content">
+                        <div class="quote-icon">"</div>
+                        <p class="testimonial-text">Working with Webzo was a game-changer for our business. They
+                            delivered a stunning website that perfectly captures our brand and has significantly
+                            increased our online conversions.</p>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <h4>Sarah Johnson</h4>
+                                <span>CEO, TechStart Solutions</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-item">
+                    <div class="testimonial-content">
+                        <div class="quote-icon">"</div>
+                        <p class="testimonial-text">The team's attention to detail and commitment to our timeline was
+                            impressive. Our e-commerce platform launched on schedule and has exceeded all performance
+                            expectations.</p>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <h4>Michael Chen</h4>
+                                <span>Founder, Urban Marketplace</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-item">
+                    <div class="testimonial-content">
+                        <div class="quote-icon">"</div>
+                        <p class="testimonial-text">Exceptional design and development work. They transformed our
+                            outdated website into a modern, mobile-responsive platform that our customers love.</p>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <h4>Emily Rodriguez</h4>
+                                <span>Marketing Director, Creative Agency</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-controls">
+                <button class="testimonial-btn prev" id="testimonial-prev">
+                    <i data-feather="chevron-left"></i>
+                </button>
+                <div class="testimonial-dots" id="testimonial-dots">
+                    <span class="dot active" data-slide="0"></span>
+                    <span class="dot" data-slide="1"></span>
+                    <span class="dot" data-slide="2"></span>
+                </div>
+                <button class="testimonial-btn next" id="testimonial-next">
+                    <i data-feather="chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Let's Connect</h2>
+                <p class="section-subtitle">Ready to start your project? Get in touch with us today</p>
+            </div>
+
+            <div class="contact-content">
+                <!-- Contact Form -->
+                <div class="contact-form">
+                    <form action="https://formspree.io/f/mkgzqnol" method="POST" class="contact-form">
+                        <div class="form-group">
+                            <input type="text" name="name" placeholder="Your Name" required>
+                            <label>Your Name</label>
+                        </div>
+
+                        <div class="form-group">
+                            <input type="email" name="email" placeholder="Your Email" required>
+                            <label>Your Email</label>
+                        </div>
+
+                        <div class="form-group">
+                            <input type="tel" name="phone" placeholder="Your Phone">
+                            <label>Your Phone (Optional)</label>
+                        </div>
+
+                        <div class="form-group">
+                            <textarea name="message" placeholder="Tell us about your project" rows="5"
+                                required></textarea>
+                            <label>Your Message</label>
+                        </div>
+
+                        <!-- Optional hidden fields -->
+                        <input type="hidden" name="_subject" value="New message from Webzo Solutions">
+
+                        <button type="submit" class="cta-button primary">Send Message</button>
+                    </form>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="contact-info">
+                    <div class="info-block">
+                        <h3>Get in Touch</h3>
+                        <p>We'd love to hear about your project and discuss how we can help bring your vision to life.
+                        </p>
+                    </div>
+
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i data-feather="mail"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <a href="mailto:Business@webzosolutions.com">Business@webzosolutions.com</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <i data-feather="phone"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <a href="tel:+92 328 2285752">+92 328 2285752</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <i data-feather="message-circle"></i>
+                            <div>
+                                <h4>WhatsApp</h4>
+                                <a href="https://wa.me/message/YOUNSBZRIKKMH1 ">+92 328 2285752</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <h4>Follow Us</h4>
+                        <div class="social-icons">
+                            <a href="https://www.facebook.com/share/1B8trs8qET/Facebook" target="_blank"><i
+                                    data-feather="facebook"></i></a>
+                            <a href="https://x.com/Solutions_Webzo" target="_blank"><i data-feather="twitter"></i></a>
+                            <a href="https://www.instagram.com/webzo_solution/?utm_source=ig_web_button_share_sheet"
+                                target="_blank"><i data-feather="instagram"></i></a>
+                            <a href="https://wa.me/message/YOUNSBZRIKKMH1" target="_blank"><img
+                                    src="/svgs/whatsapp-white-icon.svg" alt="WhatsApp"></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <span class="logo-bold">Webzo</span>
+                        <span class="logo-thin">Solutions</span>
+                    </div>
+                    <p style="color: #fff;" class="footer-description">
+                        We create digital experiences that drive results. Custom solutions for modern businesses.
+                    </p>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#portfolio">Portfolio</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="#services">Web Development</a></li>
+                        <li><a href="#services">Mobile Apps</a></li>
+                        <li><a href="#services">UI/UX Design</a></li>
+                        <li><a href="#services">E-commerce</a></li>
+                        <li><a href="#services">SEO Optimization</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4 style="color: #fff;">Stay Updated</h4>
+                    <p style="color: #afaaaa;">Subscribe to our newsletter for the latest updates and insights.</p>
+
+                    <form action="https://formspree.io/f/mkgzqnol" method="POST" class="newsletter-form"
+                        id="newsletter-form">
+                        <input type="email" name="email" placeholder="Your email" id="newsletter-email" required>
+                        <input type="hidden" name="_subject" value="Newsletter Subscriber">
+                        <button type="submit" id="newsletter-submit">
+                            <i data-feather="send"></i>
+                        </button>
+                    </form>
+
+                </div>
+
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 Webzo Solutions. All rights reserved.</p>
+            <div class="footer-legal">
+                <!-- Trigger Button -->
+                <button class="cta-button secondary" id="openPrivacyModal">Privacy Policy</button>
+
+                <!-- Privacy Policy Modal -->
+                <div id="privacyModal" class="modal-overlay">
+                    <div class="modal-content">
+                        <span class="close-btn" id="closePrivacyModal">&times;</span>
+                        <h2>Privacy Policy</h2>
+                        <p>
+                            At Webzo Solutions, your privacy is important to us. We collect only the necessary
+                            information to provide and improve our services. We do not share or sell your personal
+                            data with third parties. All collected data is securely stored and handled with utmost
+                            care. By using our site, you consent to our privacy practices. This policy may be
+                            updated periodically. For any questions or concerns about your data, feel free to
+                            contact us anytime.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Trigger Button -->
+                <button class="cta-button secondary" id="openTermsModal">Terms of Service</button>
+
+                <!-- Terms of Service Modal -->
+                <div id="termsModal" class="modal-overlay">
+                    <div class="modal-content">
+                        <span class="close-btn" id="closeTermsModal">&times;</span>
+                        <h2>Terms of Service</h2>
+                        <p>
+                            By accessing and using Webzo Solutions, you agree to our terms. All content and services
+                            provided are for lawful purposes only. You may not misuse or attempt to interfere with
+                            the functionality of our website. We reserve the right to modify or terminate services
+                            at any time. All trademarks, logos, and content remain the property of Webzo Solutions
+                            unless otherwise stated. Continued use of our site means you accept any changes to these
+                            terms. If you do not agree with any part, please discontinue using our services.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/feather-icons/4.29.2/feather.min.js"></script>
+    <script src="main.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+
+
+    <!-- Modal Container -->
+    <div id="portfolio-modal" style="
+   display: none;
+   position: fixed;
+   top: 0; left: 0;
+   width: 100%; height: 100%;
+   background-color: rgba(0,0,0,0.8);
+   justify-content: center;
+   align-items: center;
+   z-index: 9999;
+">
+        <div id="modal-content" style="
+    width: 60%;
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    position: relative;
+  " onclick="event.stopPropagation();">
+            <button onclick="closeModal()" style="
+      position: absolute;
+      top: 10px;
+      right: 15px;
+      background: crimson;
+      color: white;
+      border: none;
+      padding: 5px 10px;
+      border-radius: 4px;
+      cursor: pointer;
+    ">X</button>
+
+            <h2 id="modal-title" style="margin-bottom: 10px;"></h2>
+            <p id="modal-description" style="margin-bottom: 20px;"></p>
+
+            <!-- Swiper -->
+            <div class="swiper mySwiper">
+                <div class="swiper-wrapper" id="swiper-wrapper"></div>
+
+                <!-- Arrows -->
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+
+                <!-- Dots -->
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
